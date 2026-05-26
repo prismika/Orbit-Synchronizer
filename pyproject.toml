@@ -1,0 +1,28 @@
+[project]
+name = "orbit-synchronizer"
+version = "0.1.0"
+description = "Reconstruct finite group actions from noisy orbit data via SDP + spectral methods."
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy==2.4.3",
+    "scipy==1.17.1",
+    "cvxpy==1.8.2",
+    "scikit-learn==1.8.0",
+    "pytest==9.0.3",
+    "matplotlib==3.10.8",
+    "pandas==3.0.1",
+    "seaborn==0.13.2",
+    "trimesh==4.11.5",
+    "array-to-latex==0.92",
+    "MIDIUtil==1.2.1",
+    "pretty_midi==0.2.11",
+    "jupyterlab",
+    "ipykernel",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["test"]
